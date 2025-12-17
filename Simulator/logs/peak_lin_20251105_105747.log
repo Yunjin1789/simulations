@@ -1,0 +1,49 @@
+[LIN][PEAK] Init hardware mode=slave baud=19200
+[LIN][PEAK] Allow IDs: ALL (no filtering)
+[LIN][PEAK][trace] total=0 fwd=0 nonstd=0 errFlags=0 readErr=95 udpSent=0 udpErr=0
+[LIN][PEAK][trace] total=0 fwd=0 nonstd=0 errFlags=0 readErr=190 udpSent=0 udpErr=0
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK][trace] total=0 fwd=3 nonstd=3 errFlags=0 readErr=285 udpSent=3 udpErr=0
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK][trace] total=0 fwd=5 nonstd=5 errFlags=0 readErr=380 udpSent=5 udpErr=0
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK][trace] total=0 fwd=7 nonstd=7 errFlags=0 readErr=474 udpSent=7 udpErr=0
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK][trace] total=0 fwd=9 nonstd=9 errFlags=0 readErr=568 udpSent=9 udpErr=0
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK][trace] total=0 fwd=11 nonstd=11 errFlags=0 readErr=662 udpSent=11 udpErr=0
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK][trace] total=0 fwd=13 nonstd=13 errFlags=0 readErr=756 udpSent=13 udpErr=0
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK][trace] total=0 fwd=15 nonstd=15 errFlags=0 readErr=851 udpSent=15 udpErr=0
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK][trace] total=0 fwd=17 nonstd=17 errFlags=0 readErr=945 udpSent=17 udpErr=0
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK][trace] total=0 fwd=19 nonstd=19 errFlags=0 readErr=1040 udpSent=19 udpErr=0
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK][trace] total=0 fwd=21 nonstd=21 errFlags=0 readErr=1136 udpSent=21 udpErr=0
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK][trace] total=0 fwd=23 nonstd=23 errFlags=0 readErr=1231 udpSent=23 udpErr=0
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK][trace] total=0 fwd=25 nonstd=25 errFlags=0 readErr=1326 udpSent=25 udpErr=0
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK][trace] total=0 fwd=27 nonstd=27 errFlags=0 readErr=1421 udpSent=27 udpErr=0
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK][trace] total=0 fwd=29 nonstd=29 errFlags=0 readErr=1516 udpSent=29 udpErr=0
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8

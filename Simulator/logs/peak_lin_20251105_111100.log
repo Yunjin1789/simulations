@@ -1,0 +1,71 @@
+[LIN][PEAK] Init hardware mode=slave baud=19200
+[LIN][PEAK] Allow IDs: ALL (no filtering)
+[LIN][PEAK][hb] -> UDP send heartbeat pid=0x00 len=0
+[LIN][PEAK][trace] total=0 fwd=0 nonstd=0 errFlags=0 readErr=95 udpSent=1 udpErr=0
+[LIN][PEAK][hb] -> UDP send heartbeat pid=0x00 len=0
+[LIN][PEAK][trace] total=0 fwd=0 nonstd=0 errFlags=0 readErr=190 udpSent=2 udpErr=0
+[LIN][PEAK][hb] -> UDP send heartbeat pid=0x00 len=0
+[LIN][PEAK][trace] total=0 fwd=0 nonstd=0 errFlags=0 readErr=283 udpSent=3 udpErr=0
+[LIN][PEAK] FWD nonstd type=1 pid=0x20 len=2
+[LIN][PEAK][hb] -> UDP send heartbeat pid=0x00 len=0
+[LIN][PEAK][trace] total=0 fwd=1 nonstd=1 errFlags=0 readErr=376 udpSent=5 udpErr=0
+[LIN][PEAK][hb] -> UDP send heartbeat pid=0x00 len=0
+[LIN][PEAK][trace] total=0 fwd=1 nonstd=1 errFlags=0 readErr=470 udpSent=6 udpErr=0
+[LIN][PEAK][hb] -> UDP send heartbeat pid=0x00 len=0
+[LIN][PEAK][trace] total=0 fwd=1 nonstd=1 errFlags=0 readErr=563 udpSent=7 udpErr=0
+[LIN][PEAK][hb] -> UDP send heartbeat pid=0x00 len=0
+[LIN][PEAK][trace] total=0 fwd=1 nonstd=1 errFlags=0 readErr=657 udpSent=8 udpErr=0
+[LIN][PEAK][hb] -> UDP send heartbeat pid=0x00 len=0
+[LIN][PEAK][trace] total=0 fwd=1 nonstd=1 errFlags=0 readErr=751 udpSent=9 udpErr=0
+[LIN][PEAK][hb] -> UDP send heartbeat pid=0x00 len=0
+[LIN][PEAK][trace] total=0 fwd=1 nonstd=1 errFlags=0 readErr=845 udpSent=10 udpErr=0
+[LIN][PEAK][hb] -> UDP send heartbeat pid=0x00 len=0
+[LIN][PEAK][trace] total=0 fwd=1 nonstd=1 errFlags=0 readErr=939 udpSent=11 udpErr=0
+[LIN][PEAK][hb] -> UDP send heartbeat pid=0x00 len=0
+[LIN][PEAK][trace] total=0 fwd=1 nonstd=1 errFlags=0 readErr=1032 udpSent=12 udpErr=0
+[LIN][PEAK][hb] -> UDP send heartbeat pid=0x00 len=0
+[LIN][PEAK][trace] total=0 fwd=1 nonstd=1 errFlags=0 readErr=1126 udpSent=13 udpErr=0
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK][hb] -> UDP send heartbeat pid=0x00 len=0
+[LIN][PEAK][trace] total=0 fwd=2 nonstd=2 errFlags=0 readErr=1220 udpSent=15 udpErr=0
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK][hb] -> UDP send heartbeat pid=0x00 len=0
+[LIN][PEAK][trace] total=0 fwd=3 nonstd=3 errFlags=0 readErr=1314 udpSent=17 udpErr=0
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK][hb] -> UDP send heartbeat pid=0x00 len=0
+[LIN][PEAK][trace] total=0 fwd=4 nonstd=4 errFlags=0 readErr=1408 udpSent=19 udpErr=0
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK][hb] -> UDP send heartbeat pid=0x00 len=0
+[LIN][PEAK][trace] total=0 fwd=5 nonstd=5 errFlags=0 readErr=1502 udpSent=21 udpErr=0
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK][hb] -> UDP send heartbeat pid=0x00 len=0
+[LIN][PEAK][trace] total=0 fwd=6 nonstd=6 errFlags=0 readErr=1596 udpSent=23 udpErr=0
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK][hb] -> UDP send heartbeat pid=0x00 len=0
+[LIN][PEAK][trace] total=0 fwd=7 nonstd=7 errFlags=0 readErr=1691 udpSent=25 udpErr=0
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK][hb] -> UDP send heartbeat pid=0x00 len=0
+[LIN][PEAK][trace] total=0 fwd=8 nonstd=8 errFlags=0 readErr=1786 udpSent=27 udpErr=0
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK][hb] -> UDP send heartbeat pid=0x00 len=0
+[LIN][PEAK][trace] total=0 fwd=9 nonstd=9 errFlags=0 readErr=1881 udpSent=29 udpErr=0
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK][hb] -> UDP send heartbeat pid=0x00 len=0
+[LIN][PEAK][trace] total=0 fwd=10 nonstd=10 errFlags=0 readErr=1975 udpSent=31 udpErr=0
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK][hb] -> UDP send heartbeat pid=0x00 len=0
+[LIN][PEAK][trace] total=0 fwd=11 nonstd=11 errFlags=0 readErr=2068 udpSent=33 udpErr=0
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK][hb] -> UDP send heartbeat pid=0x00 len=0
+[LIN][PEAK][trace] total=0 fwd=12 nonstd=12 errFlags=0 readErr=2162 udpSent=35 udpErr=0
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK][hb] -> UDP send heartbeat pid=0x00 len=0
+[LIN][PEAK][trace] total=0 fwd=13 nonstd=13 errFlags=0 readErr=2257 udpSent=37 udpErr=0
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK][hb] -> UDP send heartbeat pid=0x00 len=0
+[LIN][PEAK][trace] total=0 fwd=14 nonstd=14 errFlags=0 readErr=2350 udpSent=39 udpErr=0
+[LIN][PEAK] FWD nonstd type=0 pid=0xA8 len=8
+[LIN][PEAK][hb] -> UDP send heartbeat pid=0x00 len=0
+[LIN][PEAK][trace] total=0 fwd=15 nonstd=15 errFlags=0 readErr=2443 udpSent=41 udpErr=0
+[LIN][PEAK][hb] -> UDP send heartbeat pid=0x00 len=0
+[LIN][PEAK][trace] total=0 fwd=15 nonstd=15 errFlags=0 readErr=2537 udpSent=42 udpErr=0
